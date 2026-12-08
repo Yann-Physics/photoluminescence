@@ -52,7 +52,7 @@ def creer_index(nom, pas):
 
 # Tri et affichage des statistiques
 
-def afficher_stats(bibli, pas):
+def afficher_valeurs(bibli, pas):
 
     for fenetre in sorted(bibli): #par ordre crossant 
         bibli[fenetre].sort()
@@ -93,5 +93,5 @@ def sauver_index(bibli, pas):
 # Execution du programme
 
 bibli = creer_index(nom, pas)
-afficher_stats(bibli, pas)
+afficher_valeurs(bibli, pas)
 sauver_index(bibli, pas)
